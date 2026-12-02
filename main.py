@@ -1,13 +1,20 @@
-"""Entry for make.fun bounty "Last Words at 1 Percent".
-Entry text (revised v2): I survived 47 unread messages, 3 alarms, and one 2 a.m. existential crisis — and this is how I go? Mid-scroll.
-Limit: Under 200 characters. No trailing newline is written.
+"""Last Words at 1 Percent — make.fun bounty entry.
+
+Entry: "Tell my charger I loved it. I die as I lived: at 1%, doomscrolling, pretending one more video wouldn't kill me."
+Limit: one line, under 200 characters.
 """
+
 import os
-ENTRY = "I survived 47 unread messages, 3 alarms, and one 2 a.m. existential crisis — and this is how I go? Mid-scroll."
-def main():
-    out_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+from pathlib import Path
+
+ENTRY = "Tell my charger I loved it. I die as I lived: at 1%, doomscrolling, pretending one more video wouldn't kill me."
+
+
+def main() -> None:
+    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
