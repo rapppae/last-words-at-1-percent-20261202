@@ -4,7 +4,7 @@
 
 Entry for the make.fun bounty [Last Words at 1 Percent](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504).
 
-> Tell my charger I loved it. I die as I lived: at 1%, doomscrolling, pretending one more video wouldn't kill me.
+> So this is how it ends. Not with a bang, but with a buffering wheel. Tell my charger I loved it — and my group chats I read everything.
 
 ## Run
 

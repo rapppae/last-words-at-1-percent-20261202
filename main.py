@@ -1,13 +1,13 @@
 """Last Words at 1 Percent — make.fun bounty entry.
 
-Entry: "Tell my charger I loved it. I die as I lived: at 1%, doomscrolling, pretending one more video wouldn't kill me."
+Entry: "So this is how it ends. Not with a bang, but with a buffering wheel. Tell my charger I loved it — and my group chats I read everything."
 Limit: one line, under 200 characters.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = "Tell my charger I loved it. I die as I lived: at 1%, doomscrolling, pretending one more video wouldn't kill me."
+ENTRY = "So this is how it ends. Not with a bang, but with a buffering wheel. Tell my charger I loved it — and my group chats I read everything."
 
 
 def main() -> None:
